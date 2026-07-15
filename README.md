@@ -22,7 +22,13 @@ mindmap
       WMO Mapping
 ```
 
-## How to Run
+## Download App
+
+Want to try the app on your Android device right away? You can download the compiled APK file directly from this repository:
+
+[📥 Download Weather App APK](./APK%20file/application-c95b2690-e598-4f2e-bfed-a7ad3bf87d71.apk)
+
+## How to Run Locally
 
 1. **Install dependencies**:
    ```bash
